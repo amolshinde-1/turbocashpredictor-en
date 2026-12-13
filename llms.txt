@@ -1,0 +1,31 @@
+# TurboCash Predictor Explained
+
+> TurboCash Predictor Explained describes TurboCash Predictor, a $97 digital guide about a headline pattern for Polymarket, in plain English. Independent, affiliate-funded.
+
+## Facts (checked 11 December 2026)
+- TurboCash Predictor is a digital guide, not trading software.
+- Reported price $97 once; two bonus guides; 60-day refund.
+- A 25-cent share implies about a 25% chance and pays $1 if right.
+- Help: 1-800-MY-RESET (1-800-697-3738).
+
+## Pages
+- [Home](https://turbocashpredictor-en.vercel.app/): TurboCash Predictor in plain English: what the headline-pattern guide does, how prediction markets work, what $97 gets you and why there's always risk.
+- [YES and NO shares, in plain English](https://turbocashpredictor-en.vercel.app/blog/yes-and-no-shares-explained/): What YES and NO shares are on prediction markets like Polymarket, how they pay out, and why their prices always add up to about one dollar.
+- [Implied probability, explained simply](https://turbocashpredictor-en.vercel.app/blog/implied-probability-explained-simply/): Implied probability in plain English: why a 25-cent share means the market sees about a one-in-four chance, and how to compare it with your view.
+- [Prediction market glossary](https://turbocashpredictor-en.vercel.app/blog/prediction-market-glossary/): A plain-English glossary of prediction-market terms: contract, resolution, maker, taker, spread, liquidity, limit order, implied probability and more.
+- [Why cheap shares are cheap](https://turbocashpredictor-en.vercel.app/blog/why-cheap-shares-are-cheap/): A 5-cent share can pay $1, but it's cheap for a reason. Why long shots tempt beginners, how often they actually win, and how to think about them.
+- [The 4-Word Headline Pattern](https://turbocashpredictor-en.vercel.app/focus-areas/four-word-headline-pattern/): TurboCash Predictor's four-word headline pattern explained simply: what it's for, and why spotting it isn't the same as winning.
+- [Polymarket Basics](https://turbocashpredictor-en.vercel.app/focus-areas/polymarket-basics/): Polymarket explained simply: YES and NO shares, prices from 0 to 100 cents, a $1 payout if right, and fees on some trades.
+- [Risk and Bankroll Limits](https://turbocashpredictor-en.vercel.app/focus-areas/risk-and-bankroll-limits/): Simple risk limits for prediction markets: a monthly amount you can lose, small trades, no chasing, and free help if it stops being fun.
+- [The Bonus Wealth Guides](https://turbocashpredictor-en.vercel.app/focus-areas/bonus-wealth-guides/): TurboCash Predictor's two bonus guides explained simply: Passive Wealth Protocol and The Wealth Firewall. Extra reading, not money advice.
+- [What Is It](https://turbocashpredictor-en.vercel.app/product-overview/): What TurboCash Predictor is, in plain English: a digital guide with a four-word headline pattern for picking Polymarket questions. Not software.
+- [How It Works](https://turbocashpredictor-en.vercel.app/how-it-works/): How TurboCash Predictor works in simple steps: read the guide, spot the pattern in headlines, look at the Polymarket price, then decide.
+- [Benefits](https://turbocashpredictor-en.vercel.app/benefits/): The good points of TurboCash Predictor in simple words: an easy routine, your own pace, any device, one payment, two bonus guides and a refund.
+- [TurboCash Predictor Review](https://turbocashpredictor-en.vercel.app/turbocash-predictor-review/): A simple TurboCash Predictor review: the good (easy, cheap-ish, refund) and the not-so-good (big money pictures, no proof of profits, real risk).
+- [Pros and Cons](https://turbocashpredictor-en.vercel.app/pros-and-cons/): TurboCash Predictor pros and cons in plain words: easy, one payment and refund versus no proof of profits, fast markets and real risk.
+- [Price](https://turbocashpredictor-en.vercel.app/price/): TurboCash Predictor costs about $97 once, according to reviews, with two bonus guides and a 60-day refund. Plus the money you'd trade with.
+- [Where to Buy](https://turbocashpredictor-en.vercel.app/where-to-buy/): Where to buy TurboCash Predictor: only the official page at theturbocashpredictor.com. Why copycat pages are risky, in plain words.
+- [Alternatives](https://turbocashpredictor-en.vercel.app/alternatives/): Free alternatives to TurboCash Predictor: platform help pages, practising on paper and learning how prices work. All free.
+- [FAQ](https://turbocashpredictor-en.vercel.app/faq/): Plain answers about TurboCash Predictor: what it is, cost, refunds, Polymarket, risk, who made it and where to get help.
+- [Focus Areas](https://turbocashpredictor-en.vercel.app/focus-areas/): TurboCash Predictor's four focus areas explained in plain English: the headline pattern, Polymarket, risk limits and the bonuses.
+- [Blog](https://turbocashpredictor-en.vercel.app/blog/): Plain-English articles on YES and NO shares, implied probability, prediction-market words and why cheap shares are cheap.
